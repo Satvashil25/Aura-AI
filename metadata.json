@@ -1,0 +1,7 @@
+{
+  "name": "AI Mentor: Personal Learning Assistant",
+  "description": "A highly interactive AI tutor designed to teach AI, Machine Learning, and LLMs from beginner to advanced levels with voice and text interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
